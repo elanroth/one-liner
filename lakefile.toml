@@ -11,6 +11,13 @@ name = "Lambda"
 # Compiled to native code so the reader can get through gigabyte-long lines.
 precompileModules = true
 
+# The smaller one-line proofs. The kernel checks each line as one very deep term,
+# so it needs a large stack.
+[[lean_lib]]
+name = "OneLiner"
+srcDir = "other"
+moreLeanArgs = ["--tstack=4000000"]
+
 [[lean_exe]]
 name = "gen"
 root = "Gen"

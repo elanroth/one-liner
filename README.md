@@ -32,11 +32,25 @@ holds for that theorem, that it cites only lemmas written earlier in the line, a
 kernel accepts it. The kernel has not checked the line as one single term; that needs more than
 16 GB of memory.
 
+## Other proofs
+
+`other/OneLiner.lean` holds four smaller one-line proofs, made the same way from Mathlib. They
+are short enough to sit in the repo, and for Lean's kernel to check each as one single term:
+`lake build OneLiner`.
+
+| theorem | lemmas written out | line length |
+|---|---|---|
+| Infinitude of primes | 1,358 | 2.0 MB |
+| √2 is irrational | 2,596 | 3.6 MB |
+| Lagrange's four squares | 5,432 | 7.4 MB |
+| Quadratic reciprocity | 6,999 | 9.7 MB |
+
 ## Files
 
 - `RH.lean` (the download) — the line.
 - `Lambda/`, `RHCheck.lean` — the reader for the notation, and the checker.
 - `Gen.lean`, `rh.spec` — the generator. `lake exe gen rh.spec --share` writes the line again.
+- `other/` — the four smaller proofs, and the list they are generated from.
 
 ## Credits
 
