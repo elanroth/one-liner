@@ -26,7 +26,7 @@ ulimit -s 65520 && lake env lean --tstack=4000000 --load-dynlib=.lake/build/lib/
 ```
 
 `lake build` compiles the proof the line was made from, which takes an hour or two. The last
-command takes about 20 minutes and 6 GB of memory (on Linux the library ends in `.so`). It reads
+command takes 20 to 30 minutes and 6 GB of memory (on Linux the library ends in `.so`). It reads
 the line one lemma at a time: it confirms each lemma's statement and proof term are the ones Lean
 holds for that theorem, that it cites only lemmas written earlier in the line, and that Lean's
 kernel accepts it. The kernel has not checked the line as one single term; that needs more than
