@@ -1,0 +1,24 @@
+name = "oneliner"
+defaultTargets = ["Lambda"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "Lambda"
+# Compiled to native code so the reader can get through gigabyte-long lines.
+precompileModules = true
+
+[[lean_exe]]
+name = "gen"
+root = "Gen"
+supportInterpreter = true
+
+# The golfed Lean proof of the Riemann Hypothesis (compact edition, ~76k lines).
+[[require]]
+name = "GRH"
+git = "https://github.com/lsernau/grh-lean"
+rev = "72fead102f663d5c7a407964a13dc0cf9d977207"
+subDir = "grh-compact"

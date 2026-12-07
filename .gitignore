@@ -1,0 +1,4 @@
+.lake/
+*.progress
+# the line itself: 1.3 GB, see the release
+/RH.lean
